@@ -1,0 +1,14 @@
+# Ignore composer dependencies
+/vendor/
+
+# Ignore environment files
+.env
+
+# Ignore IDE and OS files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Ignore node modules if using frontend tools
+/node_modules/
